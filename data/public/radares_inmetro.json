@@ -102,7 +102,7 @@
     }
   ],
   "fonte": {
-    "acesso_em": "2026-10-20",
+    "acesso_em": "2026-11-29",
     "licenca": "Creative Commons CCZero (dados.gov.br)",
     "nome": "Inmetro — Portal de Serviços nos Estados (PSIE), medidores de velocidade",
     "url": "https://dados.gov.br/dados/conjuntos-dados/portal-de-servicos-do-inmetro-nos-estados-psie"
@@ -115,13 +115,13 @@
       "Situação da verificação metrológica do Inmetro, não da validade jurídica de uma multa: essa depende do auto de infração e da análise do órgão autuador.",
       "Verificação vencida pode significar equipamento retirado ou substituído, e verificação em dia pode estar atrasada na base. Confirme sempre no portal oficial com o número do Inmetro da notificação.",
       "As posições no mapa (OpenStreetMap, ODbL) vêm do endereço do cadastro: imóvel exato quando o OSM tem o número da porta e, nos demais, posição aproximada calculada sobre as vias, endereços e marcos de km do OSM (cruzamento, km da rodovia, número entre endereços vizinhos ou meio da via), com erro de dezenas de metros a alguns quilômetros. Este quadro lista os medidores da base do Inmetro em Porto Feliz.",
-      "SHA-256 do arquivo filtrado: 31409bcb908b375e43ef8a06c34a630493ed575115d524652ff191ce314701a5"
+      "SHA-256 do arquivo filtrado: 2d05ee23a41ae4cd7624be04903203a1f8c48d95d87623f074c4593bf899d984"
     ]
   },
   "referencia": {
-    "fim": "2026-10-20",
+    "fim": "2026-11-29",
     "granularidade": "semanal",
-    "inicio": "2026-10-20"
+    "inicio": "2026-11-29"
   },
   "schema_version": "1.0"
 }

@@ -1,23 +1,23 @@
 {
   "doencas": {
     "chikungunya": {
-      "coletado_em": "2026-11-17",
-      "n_semanas": 202,
+      "coletado_em": "2026-11-29",
+      "n_semanas": 203,
       "primeira_se": 202301,
-      "sha256_csv": "3a656636230b220704aa755b52f7eefcb9ebc3a04fc072f8c808f7820d2854aa",
-      "ultima_se": 202645,
-      "versao_modelo": "2026-11-17"
+      "sha256_csv": "3183e5d1fecef2e9e85f82184606ee96c7dacf6960bc844e92aa2d7f36f7bf5d",
+      "ultima_se": 202646,
+      "versao_modelo": "2026-11-25"
     },
     "dengue": {
-      "coletado_em": "2026-11-17",
-      "n_semanas": 202,
+      "coletado_em": "2026-11-29",
+      "n_semanas": 203,
       "primeira_se": 202301,
-      "sha256_csv": "eebc32e90bdad7297342de7e416f9abf8a3e6335956ae7ada1587a22a17a30cc",
-      "ultima_se": 202645,
-      "versao_modelo": "2026-11-17"
+      "sha256_csv": "a26c3a75fe80f4933c132c9d50c367ddc1c236fafdd03f4d2a19f2c258560317",
+      "ultima_se": 202646,
+      "versao_modelo": "2026-11-25"
     },
     "zika": {
-      "coletado_em": "2026-11-17",
+      "coletado_em": "2026-11-29",
       "n_semanas": 59,
       "primeira_se": 202301,
       "sha256_csv": "8b73603ed3f4ff29dc986a421765288ff00e983f56c6eecf729520f92c6fa620",
@@ -26,5 +26,5 @@
     }
   },
   "fonte": "InfoDengue (Fiocruz/FGV), alertcity, geocódigo IBGE 3540606",
-  "verificado_em": "2026-11-17"
+  "verificado_em": "2026-11-29"
 }

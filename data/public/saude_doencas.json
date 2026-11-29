@@ -2950,7 +2950,7 @@
       "casos": 10,
       "casos_est": 10.0,
       "data_inicio": "2026-10-04",
-      "est_max": 10.0,
+      "est_max": 11.0,
       "est_min": 10.0,
       "grupo": "dengue",
       "inc100k": 16.8617,
@@ -2965,7 +2965,7 @@
       "casos": 11,
       "casos_est": 11.0,
       "data_inicio": "2026-10-11",
-      "est_max": 11.0,
+      "est_max": 12.0,
       "est_min": 11.0,
       "grupo": "dengue",
       "inc100k": 18.54787,
@@ -2980,7 +2980,7 @@
       "casos": 16,
       "casos_est": 16.0,
       "data_inicio": "2026-10-18",
-      "est_max": 17.0,
+      "est_max": 16.0,
       "est_min": 16.0,
       "grupo": "dengue",
       "inc100k": 26.97872,
@@ -2995,7 +2995,7 @@
       "casos": 8,
       "casos_est": 8.0,
       "data_inicio": "2026-10-25",
-      "est_max": 10.0,
+      "est_max": 9.0,
       "est_min": 8.0,
       "grupo": "dengue",
       "inc100k": 13.48936,
@@ -3008,39 +3008,54 @@
     {
       "ano": 2026,
       "casos": 12,
-      "casos_est": 13.0,
+      "casos_est": 12.0,
       "data_inicio": "2026-11-01",
-      "est_max": 15.0,
+      "est_max": 14.0,
       "est_min": 12.0,
       "grupo": "dengue",
-      "inc100k": 21.92021,
+      "inc100k": 20.234041,
       "nivel": 1,
       "recorte": "semanal",
-      "rt": 1.059669,
+      "rt": 0.98247993,
       "se": 202644,
       "semana": 44
     },
     {
       "ano": 2026,
-      "casos": 11,
-      "casos_est": 18.0,
+      "casos": 20,
+      "casos_est": 21.0,
       "data_inicio": "2026-11-08",
-      "est_max": 26.0,
-      "est_min": 12.0,
+      "est_max": 24.0,
+      "est_min": 20.0,
       "grupo": "dengue",
-      "inc100k": 30.35106,
+      "inc100k": 35.409573,
       "nivel": 1,
       "recorte": "semanal",
-      "rt": 1.5228299,
+      "rt": 1.788741,
       "se": 202645,
       "semana": 45
     },
     {
+      "ano": 2026,
+      "casos": 11,
+      "casos_est": 19.0,
+      "data_inicio": "2026-11-15",
+      "est_max": 27.0,
+      "est_min": 14.0,
+      "grupo": "dengue",
+      "inc100k": 32.03723,
+      "nivel": 1,
+      "recorte": "semanal",
+      "rt": 1.3823967,
+      "se": 202646,
+      "semana": 46
+    },
+    {
       "categoria": "atual",
       "grupo": "dengue",
-      "n": 9,
+      "n": 14,
       "recorte": "situacao",
-      "se": 202645
+      "se": 202646
     },
     {
       "ano": 2023,
@@ -6073,11 +6088,26 @@
       "semana": 45
     },
     {
+      "ano": 2026,
+      "casos": 0,
+      "casos_est": 0.0,
+      "data_inicio": "2026-11-15",
+      "est_max": 0.0,
+      "est_min": 0.0,
+      "grupo": "chikungunya",
+      "inc100k": 0.0,
+      "nivel": 1,
+      "recorte": "semanal",
+      "rt": 0.0,
+      "se": 202646,
+      "semana": 46
+    },
+    {
       "categoria": "atual",
       "grupo": "chikungunya",
-      "n": 9,
+      "n": 14,
       "recorte": "situacao",
-      "se": 202645
+      "se": 202646
     },
     {
       "ano": 2023,
@@ -6967,13 +6997,13 @@
     {
       "categoria": "desatualizado",
       "grupo": "zika",
-      "n": 1010,
+      "n": 1022,
       "recorte": "situacao",
       "se": 202407
     }
   ],
   "fonte": {
-    "acesso_em": "2026-11-17",
+    "acesso_em": "2026-11-29",
     "licenca": "Dados públicos do InfoDengue (Fiocruz/FGV); citar a fonte. Termos em https://info.dengue.mat.br/ (não verificados em texto)",
     "nome": "InfoDengue (Fiocruz/FGV) — alertas municipais de arboviroses",
     "url": "https://info.dengue.mat.br/"
@@ -6981,18 +7011,18 @@
   "painel": "saude_doencas",
   "qualidade": {
     "flag": "estimativa",
-    "n_registros": 466,
+    "n_registros": 468,
     "notas": [
       "Casos notificados são suspeitas registradas no sistema de vigilância; não são casos confirmados.",
       "As últimas semanas costumam subir depois, porque as notificações chegam com atraso. O InfoDengue estima o número final (casos estimados, com intervalo).",
       "O nível de alerta (verde, amarelo, laranja, vermelho) é calculado pelo modelo do InfoDengue com casos, clima e transmissão; não é um aviso oficial da Prefeitura.",
       "O campo de notificações acumuladas do ano da API não é usado: não bate com a soma das semanas.",
       "Sem semanas nos últimos 56 dias, aparece como sem dado recente: zika.",
-      "SHA-256 do manifesto de coleta: 852918a0c959039593f90b0e838f0ee6cd407698b846eb17cec34b26d6d14f2b"
+      "SHA-256 do manifesto de coleta: ebe504ca173628c0ed375753a470c18403fd1db5ea35d166cadd00d49c0eb3ba"
     ]
   },
   "referencia": {
-    "fim": "2026-11-14",
+    "fim": "2026-11-21",
     "granularidade": "semanal",
     "inicio": "2023-01-01"
   },

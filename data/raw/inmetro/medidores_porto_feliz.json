@@ -205,14 +205,14 @@
   "DataValidade": "20/06/2024",
   "Faixas": [
    {
-    "NumeroFaixa": "2",
+    "NumeroFaixa": "1",
     "NumeroInmetro": "",
     "NumeroSerie": "0952",
     "Sentido": "OESTE",
     "VelocidadeNominal": "120"
    },
    {
-    "NumeroFaixa": "1",
+    "NumeroFaixa": "2",
     "NumeroInmetro": "",
     "NumeroSerie": "0952",
     "Sentido": "OESTE",
