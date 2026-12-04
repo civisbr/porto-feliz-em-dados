@@ -1,0 +1,24 @@
+{
+  "acesso_em": "2026-12-04",
+  "arquivos": {
+    "EXC": {
+      "bytes_origem": 20674,
+      "linhas": 0,
+      "sha256_agregado": "53166e1602a7115b342884df5367c0adc6669530317ffd39bf8005c2fc9b317c",
+      "sha256_origem": "61221ca8e2abd2e3506ec16c6826c3535f42855648fa3b341ca7d914d91cc6af"
+    },
+    "FOR": {
+      "bytes_origem": 1996265,
+      "linhas": 13,
+      "sha256_agregado": "62faa5b29e1b48e32836fb2822f70d8669ffde87afecb5427579d84d6ec35300",
+      "sha256_origem": "5ddd7666dcaa6f57e232ad5c8af25f8c8251adef4f27c57791ec7a1d80b1f37b"
+    },
+    "MOV": {
+      "bytes_origem": 48303420,
+      "linhas": 1583,
+      "sha256_agregado": "bf5f0e37b7cfe4e956fa668460a3b574b3e90b5472ab8d3ca47a8bb7777aa3e8",
+      "sha256_origem": "e95f172377fa8c92ea477c157cc9dae2a40aba4e5d0852b99ed28efc73cebe95"
+    }
+  },
+  "competencia": "202610"
+}
