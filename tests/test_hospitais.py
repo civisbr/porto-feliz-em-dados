@@ -64,6 +64,45 @@ def test_cnes_coleta_filtra_tipos_e_grava_manifesto(tmp_path):
     assert "HOSPITAL TESTE" in linhas[1]
 
 
+def _cliente_instavel(respostas):
+    fila = iter(respostas)
+
+    def tratar(req):
+        r = next(fila)
+        if isinstance(r, Exception):
+            raise r
+        return r
+    return httpx.Client(transport=httpx.MockTransport(tratar))
+
+
+def test_cnes_api_instavel_e_consultada_de_novo(monkeypatch):
+    esperas = []
+    monkeypatch.setattr(fetch_cnes.time, "sleep", esperas.append)
+    ok = httpx.Response(200, json={"estabelecimentos": [_estab_api("2000000")]})
+    with _cliente_instavel([httpx.ConnectError("recusada"), httpx.Response(503), httpx.Response(429), ok]) as c:
+        assert "2000000" in fetch_cnes.nomes_api(c, {"05"})
+    assert esperas == list(fetch_cnes.ESPERAS_API[:3])
+
+
+def test_cnes_api_fora_do_ar_aborta_depois_das_tentativas(monkeypatch):
+    esperas = []
+    monkeypatch.setattr(fetch_cnes.time, "sleep", esperas.append)
+    n = len(fetch_cnes.ESPERAS_API) + 1
+    with _cliente_instavel([httpx.ConnectError("recusada")] * n) as c, pytest.raises(httpx.ConnectError):
+        fetch_cnes.nomes_api(c, {"05"})
+    with _cliente_instavel([httpx.Response(503)] * n) as c, pytest.raises(httpx.HTTPStatusError):
+        fetch_cnes.nomes_api(c, {"05"})
+    assert esperas == list(fetch_cnes.ESPERAS_API) * 2
+
+
+def test_cnes_erro_de_cliente_nao_e_repetido(monkeypatch):
+    esperas = []
+    monkeypatch.setattr(fetch_cnes.time, "sleep", esperas.append)
+    with _cliente_instavel([httpx.Response(400)]) as c, pytest.raises(httpx.HTTPStatusError):
+        fetch_cnes.nomes_api(c, {"05"})
+    assert esperas == []
+
+
 def test_cnes_competencia_antiga_aborta(tmp_path):
     with pytest.raises(ValueError, match="parada"):
         _coletar_cnes(tmp_path, comp="2601")
