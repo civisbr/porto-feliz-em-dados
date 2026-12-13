@@ -97,24 +97,24 @@
         "JAN-JUN_2026",
         "JUL-DEZ_2026"
       ],
-      "bytes_xlsx": 139931418,
-      "coletado_em": "2026-11-12",
+      "bytes_xlsx": 156001199,
+      "coletado_em": "2026-12-13",
       "fora_do_ano": 0,
-      "fora_dos_grupos": 53,
-      "last_modified": "Wed, 28 Oct 2026 19:54:44 GMT",
-      "registros_municipio": 642,
-      "sem_coordenada_valida": 78,
+      "fora_dos_grupos": 57,
+      "last_modified": "Thu, 26 Nov 2026 18:24:44 GMT",
+      "registros_municipio": 732,
+      "sem_coordenada_valida": 82,
       "sem_natureza": 0,
       "sha256_csv": {
-        "bairro": "c2b47ad499e8a7ee5d1cc29654d134882395a79a84e923a6ed78071e9c142e5e",
-        "conduta": "80d9f5deb851dfd1ce3e5986df65395cadce0cbc637c114478c3302cd3c54d29",
-        "grade": "9943a7358b8905d99fe51ab67359152f5b55f79c197bf69e4d6b4000af206ae6",
-        "hora": "618708068b58dec327d9f784c03e545faae307637fd90ac7b57d0b9e47e37f51",
-        "mensal": "1b59848ce125928c96c4f2ebd8057d7b8498a199bbb4799d6af3d01ae0b0156c"
+        "bairro": "4fd6fbacae007f6431225622db041a510a9cc09c820c9711bfb3e053c0326c08",
+        "conduta": "4fe6dfc51615af86890dbb88a7cf930259a59e4d32d8394b5b2a7862d121abd1",
+        "grade": "1850087ead383a445e630394b515503005bc3e52730efc2490ed11c8d5cb7f44",
+        "hora": "fbf937c9275482ca6001bd986ec8e7ec8678677fdacceaf6ba6bdb85260cdbcd",
+        "mensal": "879348a61997299c78b4fe13f4f486ea987e3ad8a3949712589f2cac2fcba755"
       },
-      "sha256_xlsx": "f627d84ea8d95ae9301180d92e267610176b00d58a3eed5f7b1a8cd4e65acbaf",
+      "sha256_xlsx": "2277a07fa5cbb5051e6b4c1314b547ec31eef0dd1a5b4fb1d324c89e18f44f11",
       "url": "https://www.ssp.sp.gov.br/assets/estatistica/transparencia/spDados/SPDadosCriminais_2026.xlsx"
     }
   },
-  "verificado_em": "2026-11-12"
+  "verificado_em": "2026-12-13"
 }
