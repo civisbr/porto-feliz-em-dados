@@ -36,6 +36,7 @@ Porto Feliz pertence à região imediata e à microrregião de Sorocaba, o que j
 ## DATASUS — CNES, SIH/SUS, SIM e SINASC
 
 - **CNES** (estabelecimentos e leitos), **SIH/SUS** (internações), **SIM** (óbitos) e **SINASC** (nascimentos) por FTP, em `.dbc`, descomprimidos por `scripts/dbc.py`.
+- Nome, endereço, telefone e coordenada dos estabelecimentos vêm da API `apidadosabertos.saude.gov.br/cnes/estabelecimentos`. Quando essa API não responde (ela chega a recusar os runners do GitHub), a coleta mantém nomes, endereços, telefones e coordenadas da última resposta por até 180 dias; a data fica em `nomes_em` no manifesto e em nota na página.
 - O recorte de Porto Feliz tem 1 hospital, 11 UBS, 1 UPA/pronto-socorro e 1 CAPS. Por serem poucos estabelecimentos, o piso de plausibilidade do `fetch_cnes` é baixo (pelo menos 1 hospital e 20 leitos existentes).
 - Atualização mensal (`hospitais.yml`, `vitais.yml`).
 
