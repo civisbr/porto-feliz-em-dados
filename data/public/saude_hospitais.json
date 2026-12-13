@@ -6,10 +6,10 @@
   },
   "dados": [
     {
-      "competencia_cnes": "202609",
-      "primeira": "202510",
+      "competencia_cnes": "202610",
+      "primeira": "202511",
       "recorte": "periodo",
-      "ultima": "202609"
+      "ultima": "202610"
     },
     {
       "cnes": "2079925",
@@ -392,31 +392,31 @@
     {
       "cnes": "2079925",
       "especialidade": "Cirúrgico",
-      "internacoes": 2365,
+      "internacoes": 2324,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2079925",
       "especialidade": "Clínico",
-      "internacoes": 1074,
+      "internacoes": 1085,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2079925",
       "especialidade": "Crônicos",
-      "internacoes": 68,
+      "internacoes": 74,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2079925",
       "especialidade": "Obstétrico",
-      "internacoes": 234,
+      "internacoes": 230,
       "recorte": "internacao_especialidade"
     },
     {
       "cnes": "2079925",
       "especialidade": "Outras especialidades",
-      "internacoes": 70,
+      "internacoes": 71,
       "recorte": "internacao_especialidade"
     },
     {
@@ -428,53 +428,53 @@
     {
       "capitulo": "Doenças do olho",
       "cnes": "2079925",
-      "internacoes": 1001,
+      "internacoes": 943,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do aparelho digestivo",
       "cnes": "2079925",
-      "internacoes": 471,
+      "internacoes": 484,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do aparelho urinário e genital",
       "cnes": "2079925",
-      "internacoes": 370,
+      "internacoes": 372,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Gravidez, parto e puerpério",
       "cnes": "2079925",
-      "internacoes": 299,
+      "internacoes": 292,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Doenças do coração e da circulação",
       "cnes": "2079925",
-      "internacoes": 255,
+      "internacoes": 272,
       "recorte": "internacao_capitulo"
     },
     {
       "capitulo": "Lesões, envenenamentos e outras causas externas",
       "cnes": "2079925",
-      "internacoes": 231,
+      "internacoes": 224,
       "recorte": "internacao_capitulo"
     },
     {
       "cnes": "2079925",
-      "dias": 9343,
+      "dias": 9451,
       "dias_uti": 0,
-      "internacoes": 3886,
+      "internacoes": 3859,
       "leitos_sus": 72,
       "meses": 12,
-      "pct_de_fora": 0.7,
+      "pct_de_fora": 0.8,
       "recorte": "internacao_total",
-      "uso_estimado_pct": 35.6
+      "uso_estimado_pct": 36.0
     }
   ],
   "fonte": {
-    "acesso_em": "2026-11-12",
+    "acesso_em": "2026-12-13",
     "licenca": "Dados abertos do Ministério da Saúde (DATASUS); citar a fonte",
     "nome": "CNES e SIH/SUS — DATASUS, Ministério da Saúde",
     "url": "https://datasus.saude.gov.br/"
@@ -484,18 +484,19 @@
     "flag": "estimativa",
     "n_registros": 35,
     "notas": [
-      "Cadastro de estabelecimentos e leitos do CNES, competência 09/2026. O cadastro é declarado pelos próprios estabelecimentos e pode estar defasado.",
-      "Internações do SIH/SUS de 10/2025 a 09/2026: só as pagas pelo SUS, sem as de convênios e particulares. Contam hospitais localizados em Porto Feliz, inclusive pacientes de outras cidades.",
+      "Cadastro de estabelecimentos e leitos do CNES, competência 10/2026. O cadastro é declarado pelos próprios estabelecimentos e pode estar defasado.",
+      "Nomes, endereços e telefones são da coleta de 12/11/2026: o cadastro aberto do Ministério da Saúde não respondeu na última atualização. Leitos e internações não são afetados.",
+      "Internações do SIH/SUS de 11/2025 a 10/2026: só as pagas pelo SUS, sem as de convênios e particulares. Contam hospitais localizados em Porto Feliz, inclusive pacientes de outras cidades.",
       "Não existe dado aberto de ocupação ou fila de hospital. O 'uso estimado dos leitos SUS' divide os dias de internação SUS dos últimos 12 meses pelo número de leitos SUS existentes multiplicado por 365. É uma ordem de grandeza, não a lotação do dia. Os dias de células com menos de 5 internações foram zerados por privacidade, o que subestima um pouco o valor.",
       "O uso estimado só aparece para hospitais com 20 leitos SUS ou mais.",
       "Contagem de internações e de dias não mede qualidade do hospital: depende do porte, da especialidade e da gravidade dos casos.",
-      "SHA-256 dos recortes de coleta: aa7317bef102942b790966461b107c4e36d2b0e07493b83d1bea2fd33c8fa947"
+      "SHA-256 dos recortes de coleta: 3e100052dd9e2f1bb1cda709afa04e92eedf7f3681b3cd485e0818e707ae9c13"
     ]
   },
   "referencia": {
-    "fim": "2026-09-30",
+    "fim": "2026-10-31",
     "granularidade": "mensal",
-    "inicio": "2025-10-01"
+    "inicio": "2025-11-01"
   },
   "schema_version": "1.0"
 }
