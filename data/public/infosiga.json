@@ -619,7 +619,7 @@
     },
     {
       "ano": 2026,
-      "categoria": "5|5",
+      "categoria": "5|6",
       "grupo": null,
       "lat": null,
       "lon": null,
@@ -686,6 +686,18 @@
       "mes": 9,
       "n": 13,
       "n2": 1,
+      "pct": null,
+      "recorte": "mensal"
+    },
+    {
+      "ano": 2026,
+      "categoria": "3|4",
+      "grupo": null,
+      "lat": null,
+      "lon": null,
+      "mes": 10,
+      "n": 13,
+      "n2": 2,
       "pct": null,
       "recorte": "mensal"
     },
@@ -1255,7 +1267,7 @@
     }
   ],
   "fonte": {
-    "acesso_em": "2026-11-16",
+    "acesso_em": "2026-12-16",
     "licenca": "Creative Commons Attribution 4.0",
     "nome": "Infosiga SP (Detran-SP) — eventos de sinistro",
     "url": "https://dadosabertos.sp.gov.br/dataset/eventos-de-sinistro"
@@ -1263,7 +1275,7 @@
   "painel": "infosiga",
   "qualidade": {
     "flag": "real",
-    "n_registros": 104,
+    "n_registros": 105,
     "notas": [
       "Sinistro é um registro de trânsito com vítima comunicado às autoridades; “fatal” significa que houve morte. “Vítimas fatais” é a soma registrada nos eventos e pode diferir da base de óbitos do Infosiga, que tem critério próprio (morte em até 30 dias).",
       "Notificações são registros com informação incompleta e ficam fora das contagens principais e do detalhe (hora, tipo, vias e mapa); em 2025 elas somam 52% dos registros, então o detalhe de 2025 subconta e não se compara com o de anos em que elas pesavam menos. A parcela varia muito de um ano para outro.",
@@ -1271,11 +1283,11 @@
       "Hora, dia da semana, tipo e vias usam 2025, o último ano completo. Vias aparecem só com 10 ou mais sinistros no ano, e combinações de hora/dia da semana e tipos com menos de 3 no ano são omitidas (filtros aplicados já na coleta, por isso, e por linhas com hora ou dia inválidos, os totais de hora, dia e tipo podem ficar um pouco abaixo da contagem mensal); contagem por via não mede perigo, depende do tamanho e do movimento da via.",
       "Mapa: sinistros de 2022 a 2025, em células de cerca de 555 m com 5 ou mais registros; a contagem mínima vale por ano (células com menos de 5 registros num ano são descartadas antes de somar os anos); entram só os anos em que ao menos 80% dos sinistros têm coordenada dentro do município. Não são publicados pontos individuais, e a contagem mensal inclui sinistros fatais, sem data nem hora exatas.",
       "O percentual de coordenada inclui as células descartadas por terem poucos registros.",
-      "SHA-256 do manifesto de coleta: 05a99f9eb6803f3d83196826dcb8c5f5b1d2fbe39426b4e522c6f32b11c059af"
+      "SHA-256 do manifesto de coleta: 1806377a4620ed81de17d2c8329f5438aa8a9c2ebbfb52a5e0dd9c9ac7c58b2e"
     ]
   },
   "referencia": {
-    "fim": "2026-09-28",
+    "fim": "2026-10-28",
     "granularidade": "mensal",
     "inicio": "2022-01-01"
   },
