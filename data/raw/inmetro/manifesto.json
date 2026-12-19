@@ -1,9 +1,9 @@
 {
-  "acesso_em": "2026-11-29",
-  "bytes_origem": 18156694,
+  "acesso_em": "2026-12-19",
+  "bytes_origem": 18250223,
   "fonte": "https://servicos.rbmlq.gov.br/dados-abertos/SP/medidores.json",
   "licenca": "Creative Commons CCZero (dados.gov.br)",
   "n_medidores": 5,
-  "sha256_filtrado": "2d05ee23a41ae4cd7624be04903203a1f8c48d95d87623f074c4593bf899d984",
-  "sha256_origem": "4ab4270fcff12335fd4396edb6c2bb9b696c388132a58930aaf80ebd2625452a"
+  "sha256_filtrado": "5e2ee017f63eb7250251cd19a328167f1442e83b9863c96e3b7a9db07e7e0782",
+  "sha256_origem": "c32fff4871d36f03e3f99cdcd1a1ded7ae70340804857abb0b192771c38c70a3"
 }
