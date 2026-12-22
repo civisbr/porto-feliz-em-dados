@@ -2965,7 +2965,7 @@
       "casos": 11,
       "casos_est": 11.0,
       "data_inicio": "2026-10-11",
-      "est_max": 11.0,
+      "est_max": 12.0,
       "est_min": 11.0,
       "grupo": "dengue",
       "inc100k": 18.54787,
@@ -2980,7 +2980,7 @@
       "casos": 17,
       "casos_est": 17.0,
       "data_inicio": "2026-10-18",
-      "est_max": 17.0,
+      "est_max": 18.0,
       "est_min": 17.0,
       "grupo": "dengue",
       "inc100k": 28.66489,
@@ -3025,7 +3025,7 @@
       "casos": 23,
       "casos_est": 23.0,
       "data_inicio": "2026-11-08",
-      "est_max": 25.0,
+      "est_max": 24.0,
       "est_min": 23.0,
       "grupo": "dengue",
       "inc100k": 38.78191,
@@ -3040,7 +3040,7 @@
       "casos": 32,
       "casos_est": 32.0,
       "data_inicio": "2026-11-15",
-      "est_max": 35.0,
+      "est_max": 34.0,
       "est_min": 32.0,
       "grupo": "dengue",
       "inc100k": 53.95744,
@@ -3053,39 +3053,69 @@
     {
       "ano": 2026,
       "casos": 23,
-      "casos_est": 25.0,
+      "casos_est": 24.0,
       "data_inicio": "2026-11-22",
-      "est_max": 30.0,
+      "est_max": 26.0,
       "est_min": 23.0,
       "grupo": "dengue",
-      "inc100k": 42.15425,
+      "inc100k": 40.468082,
       "nivel": 3,
       "recorte": "semanal",
-      "rt": 1.1403608,
+      "rt": 1.0974492,
       "se": 202647,
       "semana": 47
     },
     {
       "ano": 2026,
-      "casos": 12,
-      "casos_est": 25.0,
+      "casos": 17,
+      "casos_est": 19.0,
       "data_inicio": "2026-11-29",
-      "est_max": 38.0,
+      "est_max": 23.0,
       "est_min": 17.0,
       "grupo": "dengue",
-      "inc100k": 42.15425,
+      "inc100k": 32.03723,
       "nivel": 2,
       "recorte": "semanal",
-      "rt": 0.94446003,
+      "rt": 0.7334708,
       "se": 202648,
       "semana": 48
     },
     {
+      "ano": 2026,
+      "casos": 19,
+      "casos_est": 32.0,
+      "data_inicio": "2026-12-06",
+      "est_max": 45.0,
+      "est_min": 25.0,
+      "grupo": "dengue",
+      "inc100k": 53.95744,
+      "nivel": 2,
+      "recorte": "semanal",
+      "rt": 1.2829078,
+      "se": 202649,
+      "semana": 49
+    },
+    {
+      "ano": 2026,
+      "casos": 13,
+      "casos_est": 26.0,
+      "data_inicio": "2026-12-13",
+      "est_max": 39.0,
+      "est_min": 18.0,
+      "grupo": "dengue",
+      "inc100k": 43.84042,
+      "nivel": 2,
+      "recorte": "semanal",
+      "rt": 1.0745633,
+      "se": 202650,
+      "semana": 50
+    },
+    {
       "categoria": "atual",
       "grupo": "dengue",
-      "n": 17,
+      "n": 9,
       "recorte": "situacao",
-      "se": 202648
+      "se": 202650
     },
     {
       "ano": 2023,
@@ -6163,11 +6193,41 @@
       "semana": 48
     },
     {
+      "ano": 2026,
+      "casos": 0,
+      "casos_est": 0.0,
+      "data_inicio": "2026-12-06",
+      "est_max": 0.0,
+      "est_min": 0.0,
+      "grupo": "chikungunya",
+      "inc100k": 0.0,
+      "nivel": 1,
+      "recorte": "semanal",
+      "rt": 0.0,
+      "se": 202649,
+      "semana": 49
+    },
+    {
+      "ano": 2026,
+      "casos": 0,
+      "casos_est": 0.0,
+      "data_inicio": "2026-12-13",
+      "est_max": 0.0,
+      "est_min": 0.0,
+      "grupo": "chikungunya",
+      "inc100k": 0.0,
+      "nivel": 1,
+      "recorte": "semanal",
+      "rt": 0.0,
+      "se": 202650,
+      "semana": 50
+    },
+    {
       "categoria": "atual",
       "grupo": "chikungunya",
-      "n": 17,
+      "n": 9,
       "recorte": "situacao",
-      "se": 202648
+      "se": 202650
     },
     {
       "ano": 2023,
@@ -7057,13 +7117,13 @@
     {
       "categoria": "desatualizado",
       "grupo": "zika",
-      "n": 1039,
+      "n": 1045,
       "recorte": "situacao",
       "se": 202407
     }
   ],
   "fonte": {
-    "acesso_em": "2026-12-16",
+    "acesso_em": "2026-12-22",
     "licenca": "Dados públicos do InfoDengue (Fiocruz/FGV); citar a fonte. Termos em https://info.dengue.mat.br/ (não verificados em texto)",
     "nome": "InfoDengue (Fiocruz/FGV) — alertas municipais de arboviroses",
     "url": "https://info.dengue.mat.br/"
@@ -7071,18 +7131,18 @@
   "painel": "saude_doencas",
   "qualidade": {
     "flag": "estimativa",
-    "n_registros": 472,
+    "n_registros": 476,
     "notas": [
       "Casos notificados são suspeitas registradas no sistema de vigilância; não são casos confirmados.",
       "As últimas semanas costumam subir depois, porque as notificações chegam com atraso. O InfoDengue estima o número final (casos estimados, com intervalo).",
       "O nível de alerta (verde, amarelo, laranja, vermelho) é calculado pelo modelo do InfoDengue com casos, clima e transmissão; não é um aviso oficial da Prefeitura.",
       "O campo de notificações acumuladas do ano da API não é usado: não bate com a soma das semanas.",
       "Sem semanas nos últimos 56 dias, aparece como sem dado recente: zika.",
-      "SHA-256 do manifesto de coleta: b169507716762ac7c538e9af7079c45ee94b65f09504c807cca743d09fda8254"
+      "SHA-256 do manifesto de coleta: affa7909564db7b879bafc8105e108e6963b289ad1804bc786f5e901a7ce6567"
     ]
   },
   "referencia": {
-    "fim": "2026-12-05",
+    "fim": "2026-12-19",
     "granularidade": "semanal",
     "inicio": "2023-01-01"
   },
