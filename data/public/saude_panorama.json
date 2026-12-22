@@ -6,216 +6,6 @@
   },
   "dados": [
     {
-      "ano": 2022,
-      "bloco": "nasc_baixo_peso",
-      "categoria": "",
-      "n": 57,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "nasc_cesarea",
-      "categoria": "",
-      "n": 394,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "nasc_gestacao_valida",
-      "categoria": "",
-      "n": 609,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "nasc_idade_mae_valida",
-      "categoria": "",
-      "n": 609,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "nasc_mae_ate19",
-      "categoria": "",
-      "n": 47,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "nasc_parto_valido",
-      "categoria": "",
-      "n": 609,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "nasc_peso_valido",
-      "categoria": "",
-      "n": 609,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "nasc_prematuro",
-      "categoria": "",
-      "n": 62,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "nasc_prenatal_7ou_mais",
-      "categoria": "",
-      "n": 548,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "nasc_prenatal_valido",
-      "categoria": "",
-      "n": 608,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "nasc_total",
-      "categoria": "",
-      "n": 609,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_capitulo",
-      "categoria": "Causas externas (acidentes e violência)",
-      "n": 28,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_capitulo",
-      "categoria": "Doenças do aparelho digestivo",
-      "n": 22,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_capitulo",
-      "categoria": "Doenças do aparelho urinário e genital",
-      "n": 13,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_capitulo",
-      "categoria": "Doenças do coração e da circulação",
-      "n": 100,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_capitulo",
-      "categoria": "Doenças do sistema nervoso",
-      "n": 22,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_capitulo",
-      "categoria": "Doenças endócrinas e metabólicas",
-      "n": 21,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_capitulo",
-      "categoria": "Doenças infecciosas e parasitárias",
-      "n": 42,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_capitulo",
-      "categoria": "Doenças respiratórias",
-      "n": 41,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_capitulo",
-      "categoria": "Sintomas e sinais não classificados",
-      "n": 22,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_capitulo",
-      "categoria": "Transtornos mentais e comportamentais",
-      "n": 5,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_capitulo",
-      "categoria": "Tumores (neoplasias)",
-      "n": 74,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_externa",
-      "categoria": "Acidentes de transporte",
-      "n": 11,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_externa",
-      "categoria": "Suicídios",
-      "n": 8,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_faixa",
-      "categoria": "1 a 14 anos",
-      "n": 6,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_faixa",
-      "categoria": "15 a 29 anos",
-      "n": 10,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_faixa",
-      "categoria": "30 a 59 anos",
-      "n": 73,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_faixa",
-      "categoria": "60 a 79 anos",
-      "n": 172,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_faixa",
-      "categoria": "80 anos ou mais",
-      "n": 137,
-      "recorte": "indicador"
-    },
-    {
-      "ano": 2022,
-      "bloco": "obito_total",
-      "categoria": "",
-      "n": 401,
-      "recorte": "indicador"
-    },
-    {
       "ano": 2023,
       "bloco": "nasc_baixo_peso",
       "categoria": "",
@@ -641,10 +431,227 @@
       "categoria": "",
       "n": 500,
       "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "nasc_baixo_peso",
+      "categoria": "",
+      "n": 35,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "nasc_cesarea",
+      "categoria": "",
+      "n": 404,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "nasc_gestacao_valida",
+      "categoria": "",
+      "n": 562,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "nasc_idade_mae_valida",
+      "categoria": "",
+      "n": 562,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "nasc_mae_ate19",
+      "categoria": "",
+      "n": 43,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "nasc_parto_valido",
+      "categoria": "",
+      "n": 562,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "nasc_peso_valido",
+      "categoria": "",
+      "n": 562,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "nasc_prematuro",
+      "categoria": "",
+      "n": 52,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "nasc_prenatal_7ou_mais",
+      "categoria": "",
+      "n": 518,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "nasc_prenatal_valido",
+      "categoria": "",
+      "n": 562,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "nasc_total",
+      "categoria": "",
+      "n": 562,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_capitulo",
+      "categoria": "Causas externas (acidentes e violência)",
+      "n": 34,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_capitulo",
+      "categoria": "Doenças do aparelho digestivo",
+      "n": 16,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_capitulo",
+      "categoria": "Doenças do aparelho urinário e genital",
+      "n": 8,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_capitulo",
+      "categoria": "Doenças do coração e da circulação",
+      "n": 80,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_capitulo",
+      "categoria": "Doenças do sistema nervoso",
+      "n": 17,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_capitulo",
+      "categoria": "Doenças endócrinas e metabólicas",
+      "n": 47,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_capitulo",
+      "categoria": "Doenças infecciosas e parasitárias",
+      "n": 17,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_capitulo",
+      "categoria": "Doenças respiratórias",
+      "n": 74,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_capitulo",
+      "categoria": "Sintomas e sinais não classificados",
+      "n": 15,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_capitulo",
+      "categoria": "Transtornos mentais e comportamentais",
+      "n": 10,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_capitulo",
+      "categoria": "Tumores (neoplasias)",
+      "n": 87,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_externa",
+      "categoria": "Acidentes de transporte",
+      "n": 14,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_externa",
+      "categoria": "Suicídios",
+      "n": 5,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_faixa",
+      "categoria": "15 a 29 anos",
+      "n": 8,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_faixa",
+      "categoria": "30 a 59 anos",
+      "n": 88,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_faixa",
+      "categoria": "60 a 79 anos",
+      "n": 181,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_faixa",
+      "categoria": "80 anos ou mais",
+      "n": 128,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_faixa",
+      "categoria": "Menos de 1 ano",
+      "n": 6,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_infantil",
+      "categoria": "",
+      "n": 6,
+      "recorte": "indicador"
+    },
+    {
+      "ano": 2025,
+      "bloco": "obito_total",
+      "categoria": "",
+      "n": 413,
+      "recorte": "indicador"
     }
   ],
   "fonte": {
-    "acesso_em": "2026-11-20",
+    "acesso_em": "2026-12-22",
     "licenca": "Dados abertos do Ministério da Saúde (DATASUS); citar a fonte",
     "nome": "SIM e SINASC — DATASUS, Ministério da Saúde",
     "url": "https://datasus.saude.gov.br/"
@@ -652,20 +659,20 @@
   "painel": "saude_panorama",
   "qualidade": {
     "flag": "real",
-    "n_registros": 91,
+    "n_registros": 92,
     "notas": [
       "Óbitos e nascidos vivos de moradores de Porto Feliz, pelo local de residência da mãe ou do falecido, mesmo que o fato tenha ocorrido em outra cidade.",
-      "O ano mais recente (2024) pode ser revisado pelo Ministério da Saúde; os anteriores são mais estáveis.",
+      "O ano mais recente (2025) pode ser revisado pelo Ministério da Saúde; os anteriores são mais estáveis.",
       "Óbitos fetais (natimortos) ficam fora. A causa é a causa básica da declaração de óbito, agrupada em capítulos do CID-10.",
       "Contagens com menos de 5 ocorrências são omitidas, exceto os totais.",
       "A taxa de mortalidade infantil usa poucos casos por ano: varia de um ano para outro sem que isso signifique melhora ou piora real.",
-      "SHA-256 do recorte de coleta: 21f2f9279d1ae0cca5565ee5fe4794d2da2d06d651f18238be8090e140c0d462"
+      "SHA-256 do recorte de coleta: 7b34aa9970b6e228577cf67aebd1677bcfd7de0e135de04e7a4aad8258dd4078"
     ]
   },
   "referencia": {
-    "fim": "2024-12-31",
+    "fim": "2025-12-31",
     "granularidade": "anual",
-    "inicio": "2022-01-01"
+    "inicio": "2023-01-01"
   },
   "schema_version": "1.0"
 }
